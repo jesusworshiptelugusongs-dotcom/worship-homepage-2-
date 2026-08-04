@@ -1,0 +1,185 @@
+/* ============================================
+   jesusworshiptelugusongs.com — Homepage CSS v2
+   Theme color: #b51200 (red), dark navy header
+   ============================================ */
+
+/* HEADER BAR */
+.jw-header {
+  background: #14213d;
+  color: #ffffff;
+  padding: 16px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.jw-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.jw-logo-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.jw-header-title {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.jw-header-tagline {
+  font-size: 12px;
+  color: #f2b705;
+  margin: 0;
+}
+
+.jw-header-verse {
+  font-size: 13px;
+  color: #d9d9d9;
+  font-style: italic;
+  text-align: right;
+  max-width: 420px;
+}
+
+/* SEARCH BAR */
+.jw-search-box {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e0d3d0;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.jw-search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  padding: 4px 8px;
+  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif;
+}
+
+.jw-search-icon {
+  color: #b51200;
+  font-size: 16px;
+  margin-right: 4px;
+}
+
+/* VERSE OF THE DAY */
+.jw-verse-box {
+  background: #fff8ec;
+  border: 1px solid #f1ddb0;
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 30px;
+}
+
+.jw-verse-label {
+  color: #b5860a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jw-verse-telugu {
+  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif;
+  font-size: 16px;
+  color: #2b2b2b;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.jw-verse-english {
+  font-size: 14px;
+  color: #7a5c00;
+  font-style: italic;
+}
+
+.jw-verse-ref {
+  float: right;
+  color: #b5860a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* SECTION HEADING */
+.jw-section {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+}
+
+.jw-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #14213d;
+  margin-bottom: 18px;
+}
+
+/* CATEGORY CARDS */
+.jw-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.jw-cat-card {
+  background: #ffffff;
+  border: 1px solid #eee1de;
+  border-radius: 12px;
+  padding: 18px 16px;
+  text-decoration: none;
+  color: #2b2b2b;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.jw-cat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(181,18,0,0.15);
+}
+
+.jw-cat-icon {
+  font-size: 22px;
+}
+
+.jw-cat-name {
+  font-family: 'Noto Sans Telugu', 'Noto Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.jw-cat-count {
+  font-size: 12px;
+  color: #999;
+}
+
+@media (max-width: 640px) {
+  .jw-header { flex-direction: column; align-items: flex-start; }
+  .jw-header-verse { text-align: left; max-width: 100%; }
+  .jw-cat-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+}
