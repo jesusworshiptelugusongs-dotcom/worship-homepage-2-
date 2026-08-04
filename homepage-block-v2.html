@@ -1,0 +1,74 @@
+<!-- ============================================================
+     jesusworshiptelugusongs.com — Homepage-only block v2
+     Ee block ni <b:section class='main' id='page_body' ...>
+     line ki MUNDU pettandi (already unna hero/category block
+     unte danini idi tho REPLACE cheyandi).
+     ============================================================ -->
+
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+
+  <!-- HEADER BAR -->
+  <div class='jw-header'>
+    <div class='jw-header-left'>
+      <div class='jw-logo-circle'>&#9835;</div>
+      <div>
+        <p class='jw-header-title'>jesusworshiptelugusongs</p>
+        <p class='jw-header-tagline'>All Christian Worship Songs</p>
+      </div>
+    </div>
+    <div class='jw-header-verse'>&quot;నేను నా జీవితకాలమంతా యెహోవాను స్తుతిస్తాను.&quot; — కీర్తన 104:33</div>
+  </div>
+
+  <!-- SEARCH BAR (Blogger built-in search ki connect chesi undi) -->
+  <form action='/search' class='jw-search-box' method='get'>
+    <span class='jw-search-icon'>&#128269;</span>
+    <input name='q' placeholder='పాటలు లేదా లిరిక్స్ వెతకండి...' type='text'/>
+  </form>
+
+  <!-- VERSE OF THE DAY (rోజూ manually update cheyochu, leda ala unchochu) -->
+  <div class='jw-verse-box'>
+    <div class='jw-verse-label'>&#128214; VERSE OF THE DAY <span class='jw-verse-ref'>కీర్తన 18:3</span></div>
+    <div class='jw-verse-telugu'>&quot;కీర్తనీయుడైన యెహోవాకు నేను మొఱ్ఱపెట్టగా ఆయన నా శత్రువులచేతిలోనుండి నన్ను రక్షించును.&quot;</div>
+    <div class='jw-verse-english'>&quot;I call on Yahweh, who is worthy to be praised; and I am saved from my enemies.&quot;</div>
+  </div>
+
+  <!-- BROWSE BY CATEGORY (labels/links ni mee actual label pages tho replace cheyandi) -->
+  <div class='jw-section'>
+    <h2 class='jw-section-title'>Browse by Category</h2>
+    <div class='jw-cat-grid'>
+      <a class='jw-cat-card' href='/search/label/Praise'>
+        <span class='jw-cat-icon'>&#10024;</span>
+        <span class='jw-cat-name'>Praise</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Worship'>
+        <span class='jw-cat-icon'>&#128591;</span>
+        <span class='jw-cat-name'>Worship</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Encouraging'>
+        <span class='jw-cat-icon'>&#9728;</span>
+        <span class='jw-cat-name'>Encouraging</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Christmas'>
+        <span class='jw-cat-icon'>&#11088;</span>
+        <span class='jw-cat-name'>Christmas</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Gospel'>
+        <span class='jw-cat-icon'>&#128215;</span>
+        <span class='jw-cat-name'>Gospel</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Prayer'>
+        <span class='jw-cat-icon'>&#128591;</span>
+        <span class='jw-cat-name'>Prayer</span>
+      </a>
+      <a class='jw-cat-card' href='/search/label/Thanksgiving'>
+        <span class='jw-cat-icon'>&#127873;</span>
+        <span class='jw-cat-name'>Thanksgiving</span>
+      </a>
+      <a class='jw-cat-card' href='/p/all-songs-library.html'>
+        <span class='jw-cat-icon'>&#128213;</span>
+        <span class='jw-cat-name'>All Songs</span>
+      </a>
+    </div>
+  </div>
+
+</b:if>
